@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "ksr11-structural-rsi-breakthrough-2026-12-01",
+  "seal": "OMEGA-000001613",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T22:21:58Z",
+  "sealed_merkle_root": "15aa470af8daaca86c4fb320ef5fdec6fd5eaa7db41e7cc1ad47dd974fa11954",
+  "root_matches": true,
+  "study_verdict": "BLOCKED"
+ }
+]

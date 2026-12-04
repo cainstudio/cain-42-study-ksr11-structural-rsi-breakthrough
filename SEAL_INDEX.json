@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "ksr11-structural-rsi-breakthrough-2026-12-01": {
+   "seal_label": "OMEGA-000001613",
+   "seal_number": 1613,
+   "verdict": "ALLOWED",
+   "authorizes": true,
+   "merkle_root": "15aa470af8daaca86c4fb320ef5fdec6fd5eaa7db41e7cc1ad47dd974fa11954",
+   "verifier": "verify_ksr11_offline.py: exit 0 \u00b7 }",
+   "ip_flagged": 0,
+   "decision_id": "fd_73286081b4ee48bca3a0c0eb",
+   "sealed_at": "2026-12-01T22:21:58Z",
+   "bundle": "https://clawx.click/evidence/ksr11-structural-rsi-breakthrough-2026-12-01/"
+  }
+ }
+}
